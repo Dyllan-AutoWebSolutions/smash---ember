@@ -1,0 +1,8 @@
+# Working files, kept on the Mac only
+work/
+clips/
+stills/
+!scroll-build/stills/
+prompts/
+.claude/
+.DS_Store

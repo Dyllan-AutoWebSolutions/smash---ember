@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Smash &amp; Ember: a scroll demo by AutoWeb Solutions</title>
+<meta name="description" content="A demo website for a made-up burger restaurant. Scroll and the burger comes together layer by layer.">
+<meta name="theme-color" content="#1b1c19">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="scroll-build/scroll-build.css">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<main>
+  <section id="scroll-build"><h1 class="sb__headline"><span>Smash &amp;</span> <span>Ember</span></h1><noscript><img src="scroll-build/stills/whole.jpg" alt="A double smash burger on a round wooden board"></noscript></section>
+
+  <section id="menu" class="menu">
+    <div class="wrap">
+      <h2>Short menu. Hot plate.</h2>
+      <ul class="dishes">
+        <li><h3>Double Ember</h3><span class="price">R119</span><p>Two patties, two cheddars, onion, pickles, tomato, lettuce, ember sauce.</p></li>
+        <li><h3>Single Ember</h3><span class="price">R89</span><p>The same burger with one patty.</p></li>
+        <li><h3>Plain Smash</h3><span class="price">R79</span><p>One patty, one cheddar, pickles. Nothing else.</p></li>
+        <li><h3>Skin-on chips</h3><span class="price">R39</span><p>Cooked twice and salted, with ember sauce on the side.</p></li>
+      </ul>
+      <div class="order">
+        <button type="button" class="wa" aria-expanded="false" aria-controls="wa-note">Order on WhatsApp</button>
+        <p id="wa-note" role="status" hidden>On a live site this opens a WhatsApp chat with the restaurant. This is a demo, so no number is connected.</p>
+        <p class="small">Sample menu and sample prices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="made" aria-labelledby="made-title">
+    <div class="wrap">
+      <h2 id="made-title">How this was made</h2>
+      <p class="lead">No camera, no studio and no burger. Two matching pictures, one short clip, and a page that plays it at the speed you scroll.</p>
+      <ol class="steps">
+        <li><img src="images/step-1-whole.jpg" width="900" height="750" loading="lazy" alt="The whole burger on a round wooden board"><h3>The whole burger</h3><p>One picture, made with AI, with empty space left above it for the layers to rise into.</p></li>
+        <li><img src="images/step-2-burst.jpg" width="900" height="750" loading="lazy" alt="The same burger with its layers floating apart"><h3>The same burger, open</h3><p>An edit of the first picture. The board, the light and the bottom bun stay exactly where they were.</p></li>
+        <li><img src="images/step-3-together.jpg" width="900" height="750" loading="lazy" alt="Four moments from the clip, from open to nearly closed"><h3>Five seconds between them</h3><p>A clip of the burger opening, cut into 73 still frames and turned around. Your scroll picks the frame.</p></li>
+      </ol>
+      <p class="lead end">It works for anything with layers or a before and after: a plate of food, a roof, a garden, a kitchen.</p>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><p>Demo built by <a href="https://autowebsolutions.co.za">AutoWeb Solutions</a>, Worcester.</p><a href="#scroll-build">Back to the burger</a></div></footer>
+
+<script src="scroll-build/vendor/gsap.min.js"></script>
+<script src="scroll-build/vendor/ScrollTrigger.min.js"></script>
+<script src="scroll-build/scroll-build.js"></script>
+<script src="scroll-build/settings.js?v=3"></script>
+<script>
+const wa = document.querySelector('.wa'), note = document.getElementById('wa-note')
+wa.addEventListener('click', () => { note.hidden = false; wa.setAttribute('aria-expanded', 'true') })
+</script>
+</body>
+</html>
